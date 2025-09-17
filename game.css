@@ -1,0 +1,13 @@
+canvas{
+    background-image: url(brick.png);
+    display: block;
+    margin: 1em auto;
+}
+
+html{
+    background-color: rgb(169, 5, 169);
+}
+#outcome{
+    text-align: center;
+    font-size: 60px;
+}
